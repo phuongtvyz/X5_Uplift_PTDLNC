@@ -1,0 +1,13 @@
+Check,Passed,Detail
+Locked test size,True,N=28006
+Action limit,True,K=5601
+Budget limit,True,B=8961
+Confidence intervals (policy),True,DR estimate must lie within its CI
+Confidence intervals (paired),True,Paired estimate must lie within its CI
+Paired arithmetic - Pre_Guardrail,True,Calculated=-0.0002267854; Reported=-0.0002267854
+Paired arithmetic - Post_Guardrail,True,Calculated=0.0001551851; Reported=0.0001551851
+Guardrail action count - Current,True,4470 -> 4006
+Guardrail budget - Current,True,8961 -> 8030
+Guardrail action count - Challenger,True,5601 -> 4897
+Guardrail budget - Challenger,True,8961 -> 8202
+Predictive score ranges,True,"ROC-AUC, Brier, ECE in [0,1]"

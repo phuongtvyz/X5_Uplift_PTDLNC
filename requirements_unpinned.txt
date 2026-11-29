@@ -1,0 +1,8 @@
+# Main libraries used by the notebooks; version pins require confirmed Colab environment
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+joblib
+shap

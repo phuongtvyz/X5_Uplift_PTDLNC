@@ -1,0 +1,13 @@
+{
+  "checkpoint": "CP13",
+  "three_cp12_tables_available": true,
+  "cp12_numerical_qc_passed": true,
+  "freeze_file_status": "FOUND",
+  "model_hash_status": "HASH_MISMATCH_OR_MISSING",
+  "freeze_execution_provenance": "NOT_FULLY_VERIFIED",
+  "historically_unseen_test_guaranteed": false,
+  "oot_verified": false,
+  "treatment_assignment_verified": false,
+  "production_release": "NO_GO",
+  "source_files_unchanged": true
+}

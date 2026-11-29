@@ -1,0 +1,4 @@
+Ranking,N_VAL_EVAL,AUUC_observed_rate_normalized,Qini_coefficient_conversions,Evaluation,Causal_assignment
+Uplift_LR,14003,0.018951747354365143,15.642023125728317,"Exploratory validation, not out-of-time",NOT_VERIFIED
+Uplift_RF,14003,0.017840437551122506,8.092004591899212,"Exploratory validation, not out-of-time",NOT_VERIFIED
+Response,14003,0.019683820308803623,20.884071082214575,"Exploratory validation, not out-of-time",NOT_VERIFIED

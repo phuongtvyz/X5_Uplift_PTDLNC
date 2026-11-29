@@ -1,0 +1,6 @@
+Chi_so,Gia_tri,Don_vi
+Số khách hàng,28006.0,khách hàng
+ROC-AUC,0.543946652518129,0-1
+Brier Score,0.2343766642008315,0-1
+ECE,0.0008358340396841,0-1
+ATE theo AIPW/DR,3.3099864718738,điểm phần trăm

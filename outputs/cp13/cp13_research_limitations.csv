@@ -1,0 +1,7 @@
+Issue,Status,Implication
+Treatment assignment,NOT_VERIFIED,Causal interpretation depends on unverified identification assumptions.
+Out-of-Time validation,NOT_VERIFIED,Random split does not establish temporal generalization.
+Historical test independence,LIMITED,An earlier course exercise used a different split of the same source data.
+Freeze execution provenance,NEEDS_RECONCILIATION,"Uploaded notebook previously recorded a CP12.1 specification mismatch. Three CP12 result CSVs exist, but their exact model-version lineage is not fully verified."
+Intervention costs,SIMULATED,Costs 1/2/3 cannot be interpreted as observed business costs or ROI.
+Production release,NO_GO,Offline technical success is not sufficient for operational deployment.

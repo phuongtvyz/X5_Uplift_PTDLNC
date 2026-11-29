@@ -1,0 +1,7 @@
+Policy,DR_Gain,Validation_Benchmark_Gap,Interpretation
+Random,0.0101046091627438,0.0014961740220155,Exploratory gap to best observed VAL_EVAL policy; NOT causal regret
+Response_rank,0.0116007831847593,0.0,Exploratory gap to best observed VAL_EVAL policy; NOT causal regret
+Greedy_LR,0.0108732152642682,0.0007275679204911002,Exploratory gap to best observed VAL_EVAL policy; NOT causal regret
+Greedy_LR_per_cost,0.009684989013042,0.0019157941717173003,Exploratory gap to best observed VAL_EVAL policy; NOT causal regret
+MILP_LR,0.0073102338620047,0.0042905493227546,Exploratory gap to best observed VAL_EVAL policy; NOT causal regret
+MILP_RF,0.0030910196182542,0.0085097635665051,Exploratory gap to best observed VAL_EVAL policy; NOT causal regret
